@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Test coverage
+coverage/
+
+# Vitest browser-mode failure screenshots
+**/__screenshots__/
+
+# Turbo / cache
+.turbo/
+
+# Brainstorming companion mockups
+.superpowers/
+
+# Local project blueprints
+/blueprints/

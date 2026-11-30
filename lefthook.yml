@@ -1,0 +1,30 @@
+# EXAMPLE USAGE:
+#
+#   Refer for explanation to following link:
+#   https://lefthook.dev/configuration/
+#
+# pre-push:
+#   jobs:
+#     - name: packages audit
+#       tags:
+#         - frontend
+#         - security
+#       run: yarn audit
+#
+#     - name: gems audit
+#       tags:
+#         - backend
+#         - security
+#       run: bundle audit
+#
+pre-commit:
+  piped: true
+  jobs:
+    - name: lint
+      glob:
+        - "*.ts"
+      run: pnpm run lint-fix
+      stage_fixed: true
+    - name: format
+      run: pnpm run format-fix
+      stage_fixed: true
